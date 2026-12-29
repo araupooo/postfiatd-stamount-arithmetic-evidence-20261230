@@ -1,0 +1,2 @@
+FAIL C01 src/libxrpl/protocol/STAmount.cpp:894-910 TAMPERED-NEEDLE canonicalize
+TAMPER correctly failed (expected failure)

@@ -1,0 +1,10 @@
+PASS canonicalize
+PASS integral_branch
+PASS offset_range
+PASS mantissa_range
+PASS stamount_impl
+PASS canonicalize_member
+PASS zero_sign_normalized
+PASS rounding_truncates
+PASS add_amounts
+TOTAL 9 passed, 0 failed
